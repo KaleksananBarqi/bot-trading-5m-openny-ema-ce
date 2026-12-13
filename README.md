@@ -1,0 +1,1 @@
+# bot-trading-5m-openny-ema-ce
