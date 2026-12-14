@@ -84,10 +84,10 @@ class StrategyConfig(BaseModel):
     trade_weekends: bool = False
     skip_us_holidays: bool = False
 
-    # Parameter Indikator
-    ema_length: int = Field(default=12, ge=2)
+    # Parameter Indikator (default optimal hasil backtest BTCUSDT 2026)
+    ema_length: int = Field(default=50, ge=2)
     ce_atr_period: int = Field(default=22, ge=2)
-    ce_atr_multiplier: float = Field(default=8.0, gt=0.0)
+    ce_atr_multiplier: float = Field(default=20.0, gt=0.0)
     ce_use_close: bool = False
 
     # Manajemen Risiko & Leverage
